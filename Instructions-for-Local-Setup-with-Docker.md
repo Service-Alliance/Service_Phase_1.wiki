@@ -77,9 +77,11 @@
 
 If you make changes to the Gemfile or the docker-compose file to try out some different configurations, **you will need to rebuild.** 
 
-`$ docker-compose run web bundle install` to sync changes in the **Gemfile.lock** to the host, followed by `$ docker-compose up --build`
+#### Re-build Commands
+1. `$ docker-compose run web bundle install` (synchronizes changes in the **Gemfile.lock** to the host)
+2.`$ docker-compose up --build`
 
-Some changes will require only `docker-compose up --build`, but a full rebuild requires a re-run of 
+When not introducing a new gem or making more subtle changes can simply run `docker-compose up --build`
 
 
 

@@ -67,17 +67,18 @@
     $ rm –Rf tmp/pids/server.pid
     $ docker-compose up
 
-### Restarting the Project
+### Restarting the Project for 
 #### 1) To restart the project in the project directory first run:
     $ docker-compose up
 #### 2) Restart the Database by using this command in a seperate terminal:
     $ docker-compose run web rake db:create
 
-### Rebuilding the application
+## Customizing the Development Setup
 
-If you make changes to the Gemfile or the docker-compose file to try out some different configurations, **you will need to rebuild.** 
+When you make changes to Either the Gemfile or docker-compose file to try out some different configurations or when developing new features, **you must follow these steps.**
 
-#### Re-build Commands
+### Re-build Commands
+1. '$ docker-compose down
 1. `$ docker-compose run web bundle install` (synchronizes changes in the **Gemfile.lock** to the host)
 2.`$ docker-compose up --build`
 

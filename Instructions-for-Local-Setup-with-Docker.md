@@ -75,7 +75,13 @@
 
 ### Rebuilding the application
 
-If you make changes to the Gemfile or the docker-compose file to try out some different configurations, you will need to rebuild. Some changes will require only `docker-compose up --build`, but a full rebuild requires a re-run of `$ docker-compose run web bundle install` to sync changes in the **Gemfile.lock** to the host, followed by `$ docker-compose up --build`
+If you make changes to the Gemfile or the docker-compose file to try out some different configurations, **you will need to rebuild.** 
+
+`$ docker-compose run web bundle install` to sync changes in the **Gemfile.lock** to the host, followed by `$ docker-compose up --build`
+
+Some changes will require only `docker-compose up --build`, but a full rebuild requires a re-run of 
+
+
 
 *Note : If you are passing any AWS access credentials, Please declare them in docker-compose.yml file as show in below*
 

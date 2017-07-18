@@ -31,17 +31,17 @@
 
 #### 5. By default, Rails expects a database to be running on localhost - so you need to point it at the db container instead. You also need to change the database and username to align with the defaults set by the Postgres image by deleting the text **config/database.yml** and pasting in the code in its place.
 
-default: &default
- adapter: postgresql
- encoding: unicode
- pool: 5
- development:
- <<: *default
- database: development
- username: postgres
- password: password
- host: db
- port: 5432
+    default: &default
+     adapter: postgresql
+     encoding: unicode
+     pool: 5
+     development:
+       <<: *default
+       database: development
+       username: postgres
+       # password: password
+       host: db
+       port: 5432
  
 
 #### 5. Run below command to build web & db images. It will also spin up containers.

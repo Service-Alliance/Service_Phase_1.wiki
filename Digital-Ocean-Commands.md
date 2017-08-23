@@ -12,7 +12,9 @@ If assets folder updated:
 
     RAILS_ENV=production rake assets:precompile
 
+Launch data migrations:
 
+    RAILS_ENV=production rake seed:migrate
 Reset Unicorn:
 
     service unicorn restart

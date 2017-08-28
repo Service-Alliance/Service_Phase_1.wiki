@@ -1,3 +1,5 @@
+Currently application only work for root user. Using rails user would end with issues while installing gems.
+
 Load ENV Variables: 
 
     . /etc/default/unicorn

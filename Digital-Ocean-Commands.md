@@ -1,7 +1,9 @@
 Currently application only work for root user. Using rails user would end with issues while installing gems.
 
--- GIT SETUP --
+## GIT SETUP (currently works only on staging)
 git clone https://github.com/Service-Alliance/Service_Phase_1.git Service_Phase_1
+
+update later with:
 go into folder and use `git pull origin master`.
 
 Load ENV Variables: 

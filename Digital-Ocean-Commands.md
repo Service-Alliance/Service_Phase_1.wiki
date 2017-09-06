@@ -10,6 +10,9 @@ Load ENV Variables:
 
     . /etc/default/unicorn
 
+Update dependencies:
+
+    bundle install
 
 If migrations needed:
 

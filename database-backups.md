@@ -15,3 +15,4 @@ locally:
 - `rake db:rebuild`
 
 to staging:
+- `psql -U rails --no-password servpro_production < latest.dump`
